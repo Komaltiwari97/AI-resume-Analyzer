@@ -1,0 +1,11 @@
+
+streamlit
+pandas
+numpy
+pymupdf
+plotly
+python-dotenv
+scikit-learn
+spacy
+mysql-connector-python
+bcrypt
