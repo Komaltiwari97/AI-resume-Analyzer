@@ -107,4 +107,5 @@ Currently under development. New features and improvements will be added progres
 
 ---
 
+---
 If you find this project interesting, feel free to explore the repository and follow its development.
