@@ -1,0 +1,45 @@
+
+{
+  "Programming Languages": [
+    "Python",
+    "Java",
+    "C",
+    "C++",
+    "JavaScript",
+    "R"
+  ],
+  "Data Analysis": [
+    "Excel",
+    "Advanced Excel",
+    "SQL",
+    "MySQL",
+    "Power BI",
+    "Tableau",
+    "Pandas",
+    "NumPy",
+    "Matplotlib",
+    "Seaborn"
+  ],
+  "Machine Learning": [
+    "Machine Learning",
+    "Deep Learning",
+    "Scikit-learn",
+    "TensorFlow",
+    "NLP"
+  ],
+  "Web Development": [
+    "HTML",
+    "CSS",
+    "React",
+    "Streamlit",
+    "Flask",
+    "Django"
+  ],
+  "Tools": [
+    "Git",
+    "GitHub",
+    "Jupyter Notebook",
+    "VS Code",
+    "MySQL Workbench"
+  ]
+}
