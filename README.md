@@ -109,3 +109,36 @@ Currently under development. New features and improvements will be added progres
 
 ---
 If you find this project interesting, feel free to explore the repository and follow its development.
+## Resume Skill Extraction Module
+
+Added a skill extraction module that identifies technical skills from resume text using Python and Regular Expressions (Regex).
+
+### Features
+- Automatic skill detection from resume text.
+- Categorizes skills into different domains.
+- Supports Regex-based matching to reduce false matches.
+- Identifies skills in the following categories:
+  - Programming
+  - Data Analysis
+  - Machine Learning
+  - Database
+
+### Technologies Used
+- Python 3.14.6
+- Regular Expressions (re module)
+
+### How to Run
+
+```bash
+python modules/test_skills_extractor.py
+```
+
+### Current Development Status
+- [x] PDF resume text extraction
+- [x] Basic skill extraction
+- [x] Regex-based skill matching
+- [ ] Job description analysis
+- [ ] Resume-job matching score
+- [ ] Missing skills identification
+- [ ] Streamlit dashboard integration
+- [ ] MySQL integration
